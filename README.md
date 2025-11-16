@@ -67,6 +67,8 @@ All plots are stored in `/reports/visuals/`.
 
 ## ▶️ How to Run the Project
 
-1. Clone the repo:
+1. Clone the repo:https://github.com/yourusername/loan-default-risk-eda.git
+
+
 
 
