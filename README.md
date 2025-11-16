@@ -60,10 +60,6 @@ All plots are stored in `/reports/visuals/`.
 
 ## 🛠️ Tools & Technologies
 
-- **Python**
-- **Pandas**, **NumPy**
-- **Matplotlib**
-- **Jupyter Notebook**
 - **Excel**
 - **Git/GitHub**
 
